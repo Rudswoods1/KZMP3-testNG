@@ -1,0 +1,5 @@
+Test Name: testNavigationMenu
+Status: Pass
+Start Time: Thu Jan 22 15:56:25 GMT+05:00 2026
+End Time: Thu Jan 22 15:56:30 GMT+05:00 2026
+Duration: 5217 ms
